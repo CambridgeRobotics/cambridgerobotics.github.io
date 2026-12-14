@@ -804,3 +804,6 @@ a.title-link:hover{text-decoration:underline;text-decoration-color:#F8D000;text-
 /* v200: overview figure sizing */
 .area-overview{max-width:760px;margin:8px 0 40px}
 .area-overview svg{width:100%;height:auto}
+
+/* overview figures: left art/title removed, keep text scale */
+.area-overview{max-width:606px}
